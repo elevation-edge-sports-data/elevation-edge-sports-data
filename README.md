@@ -2,9 +2,9 @@ Sports software for hockey, football, and basketball. Predictive modeling, simul
 
 ---
 
-### [MultiSport Playoff Lab](https://multisport-elo-lab.streamlit.app/)
+### [MultiSport Playoff Lab](https://multisport-playoff-lab.streamlit.app/)
 
-Elo ratings plus Monte Carlo simulation for NHL, NFL, and NBA. Set model parameters, run a grid search, and simulate the schedule and playoff bracket. Playoff odds and win distributions, model calibration, and an Excel export.
+Simulation dashboard for NHL, NFL, and NBA. Customize and grid search model parameters, and run your own Monte Carlo simulations. Refresh live slate button pulls the latest results on request and locks those games into the next simulation.
 
 ### [MultiSport Live Win Probability](https://github.com/elevation-edge-sports-data/multisport-live-win-probability)
 
@@ -18,7 +18,7 @@ A 3D hockey game for web browser, built with React Three Fiber and a 60 Hz sim. 
 
 A 3D football game for web browser on one HTML5 canvas. Authored offense and defense playbooks, Game and Practice modes, keyboard or gamepad, and five control profiles. Uniforms, stadium, and a freestyle camera in live play and replay.
 
-### [Playoff Elimination History](https://elevation-edge-sports-data.github.io/playoff-elimination-history/)
+### [Playoff Elimination Tracker](https://elevation-edge-sports-data.github.io/playoff-elimination-tracker/)
 
 A map of every playoff elimination in the NHL (1918–2026), NFL (1966–2025), and NBA (1947–2026). Season-specific logos, arena locations, and a 2D or 3D camera.
 
@@ -26,7 +26,7 @@ A map of every playoff elimination in the NHL (1918–2026), NFL (1966–2025), 
 
 Home team win probability models for the 2025-26 NBA season, using only information available before tipoff. Log5, logistic regression, random forest, and XGBoost, with chronological validation and calibration diagnostics.
 
-### [NHL Team History](https://elevation-edge-sports-data.github.io/nhl-team-history/)
+### [NHL Franchise History](https://elevation-edge-sports-data.github.io/nhl-franchise-history/)
 
 Interactive NHL dashboard with 100+ years of regular-season and playoff results, plus modern process stats (xGF%, CF%, FF%). Team or franchise view, a sortable table, and charts that combine regular-season, playoff, and process stats history.
 
