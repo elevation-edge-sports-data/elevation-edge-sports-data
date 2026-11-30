@@ -1,4 +1,4 @@
-Sports software for hockey, football, and basketball. Predictive modeling, simulations, dashboards, and games.
+Sports software for hockey, football, and basketball.
 
 ---
 
